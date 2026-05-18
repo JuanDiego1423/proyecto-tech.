@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>TechSphere · Programación e IA</title>
+    <!-- Fuentes modernas -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome 6 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- CSS separado - RUTA CORREGIDA -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">
+            <i class="fas fa-microchip"></i> Tech<span style="color: #a855f7"
+              >Sphere</span
+            >
+          </div>
+          <ul class="nav-links">
+            <li>
+              <a href="#tech"><i class="fas fa-code"></i> Tech</a>
+            </li>
+            <li>
+              <a href="#ai"><i class="fas fa-brain"></i> IA</a>
+            </li>
+            <li>
+              <a href="#lab"><i class="fas fa-flask"></i> Laboratorio IA</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <header>
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">
+            <i class="fas fa-microchip"></i> Tech<span style="color: #a855f7"
+              >Sphere</span
+            >
+          </div>
+          <!-- Botón menú hamburguesa para móvil -->
+          <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+          <ul class="nav-links" id="navLinks">
+            <li>
+              <a href="#tech"><i class="fas fa-code"></i> Tech</a>
+            </li>
+            <li>
+              <a href="#ai"><i class="fas fa-brain"></i> IA</a>
+            </li>
+            <li>
+              <a href="#lab"><i class="fas fa-flask"></i> Laboratorio IA</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <!-- Sección hero -->
+        <div class="hero">
+          <h1>
+            Donde <span class="highlight">Código</span> e
+            <span class="highlight">Inteligencia Artificial</span> se fusionan
+          </h1>
+          <p>
+            Explora los fundamentos de la programación moderna, frameworks de
+            vanguardia y el impacto revolucionario de la IA en el desarrollo de
+            software.
+          </p>
+          <div class="btn-group">
+            <a href="#lab" class="btn btn-primary"
+              ><i class="fas fa-robot"></i> Probar IA en vivo</a
+            >
+            <a href="#tech" class="btn btn-outline"
+              ><i class="fas fa-laptop-code"></i> Tecnologías</a
+            >
+          </div>
+        </div>
+
+        <!-- Sección: Tecnologías de programación -->
+        <div id="tech">
+          <div class="section-title">
+            <span><i class="fas fa-cogs"></i> Ecosistema Tech 2026</span>
+          </div>
+          <div class="cards-grid">
+            <div class="tech-card">
+              <div class="tech-icon"><i class="fab fa-python"></i></div>
+              <h3>Python & AI</h3>
+              <p>
+                Lenguaje predominante en machine learning, data science y
+                frameworks como TensorFlow, PyTorch y LangChain.
+              </p>
+            </div>
+            <div class="tech-card">
+              <div class="tech-icon"><i class="fab fa-js"></i></div>
+              <h3>JavaScript/TS</h3>
+              <p>
+                Fullstack + IA en el navegador con Transformers.js,
+                TensorFlow.js y ecosistema Node para agentes inteligentes.
+              </p>
+            </div>
+            <div class="tech-card">
+              <div class="tech-icon"><i class="fas fa-cloud-arrow-up"></i></div>
+              <h3>Cloud & MLOps</h3>
+              <p>
+                Despliegue de modelos, LLMs, orquestación con Docker, Kubernetes
+                y plataformas serverless.
+              </p>
+            </div>
+            <div class="tech-card">
+              <div class="tech-icon"><i class="fas fa-database"></i></div>
+              <h3>Vector DBs</h3>
+              <p>
+                Pinecone, Chroma, Weaviate: la nueva era de búsqueda semántica y
+                RAG para aplicaciones con IA generativa.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sección IA destacada -->
+        <div id="ai">
+          <div class="section-title">
+            <span
+              ><i class="fas fa-microchip"></i> Inteligencia Artificial en
+              producción</span
+            >
+          </div>
+          <div class="timeline">
+            <div class="milestone">
+              <i class="fas fa-robot"></i>
+              <strong>LLMs</strong>
+              <small>GPT-4, Claude, Gemini</small>
+            </div>
+            <div class="milestone">
+              <i class="fas fa-chart-line"></i>
+              <strong>AutoML</strong>
+              <small>entrenamiento automático</small>
+            </div>
+            <div class="milestone">
+              <i class="fas fa-eye"></i>
+              <strong>Visión</strong>
+              <small>YOLO, SAM, DINOv2</small>
+            </div>
+            <div class="milestone">
+              <i class="fas fa-comment-dots"></i>
+              <strong>RAG</strong>
+              <small>+ Agentes autónomos</small>
+            </div>
+          </div>
+          <p style="text-align: center; margin-bottom: 1.5rem">
+            La sinergia entre <strong>programación</strong> e
+            <strong>IA</strong> está automatizando tareas complejas, generando
+            código y potenciando la creatividad humana.
+          </p>
+        </div>
+
+        <!-- Laboratorio interactivo -->
+        <div id="lab" class="code-lab">
+          <h2>
+            <i class="fas fa-brain"></i> 🤖 Laboratorio: Asistente IA de
+            programación
+          </h2>
+          <p style="margin-bottom: 1rem">
+            Escribe un fragmento de código (Python, JavaScript, o consulta) y
+            nuestro "motor IA" simulado te dará retroalimentación inteligente,
+            consejos y posibles mejoras. ¡Prueba prompt sobre IA o debugging!
+          </p>
+
+          <!-- api de google -->
+          <div
+            class="api-status-bar"
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 1rem;
+              flex-wrap: wrap;
+              gap: 0.5rem;
+            "
+          >
+            <div style="display: flex; align-items: center; gap: 0.5rem">
+              <i class="fas fa-brain"></i>
+              <span style="font-weight: 500">Motor IA:</span>
+              <select
+                id="aiMode"
+                style="
+                  background: #1e293b;
+                  border: 1px solid #38bdf8;
+                  border-radius: 20px;
+                  padding: 0.3rem 0.8rem;
+                  color: white;
+                "
+              >
+                <option value="gemini">🧠 Gemini AI (Recomendado)</option>
+                <option value="simulated">💻 Simulado (Local)</option>
+              </select>
+            </div>
+            <button
+              id="configureGeminiBtn"
+              style="
+                background: #38bdf8;
+                border: none;
+                border-radius: 20px;
+                padding: 0.3rem 0.8rem;
+                cursor: pointer;
+                font-size: 0.8rem;
+              "
+            >
+              <i class="fas fa-key"></i> Configurar Gemini
+            </button>
+          </div>
+
+          <div class="ai-demo">
+            <div class="editor-box">
+              <label for="codeInput" style="font-weight: 600"
+                ><i class="fas fa-terminal"></i> Tu código / prompt:</label
+              >
+              <textarea
+                id="codeInput"
+                rows="5"
+                placeholder='Ejemplos:&#10;def suma(a,b): return a+b&#10;&#10;O escribe: "¿Cómo optimizar un bucle en Python?"&#10;O incluso: "Explica qué es una red neuronal"'
+              >
+def factorial(n):
+    if n <= 1:
+        return 1
+    else:
+        return n * factorial(n-1)
+
+# ¿Es eficiente? Comentarios IA</textarea
+              >
+              <button class="run-btn" id="analyzeBtn">
+                <i class="fas fa-magic"></i> Analizar con IA
+              </button>
+              <p style="font-size: 0.75rem; margin-top: 0.5rem; opacity: 0.8">
+                * Simulación de modelo de lenguaje con respuestas técnicas
+                enfocadas en programación e IA.
+              </p>
+            </div>
+            <div class="response-box" id="responseBox">
+              <p>
+                <i class="fas fa-spinner fa-pulse"></i> Esperando tu consulta...
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!--ejecutar codigo en tiempo real -->
+        <div class="execution-panel" style="margin-top: 2rem">
+          <h3>
+            <i class="fas fa-play-circle"></i> Ejecutar código en tiempo real
+          </h3>
+          <div class="execution-controls">
+            <select id="languageSelect" class="language-select">
+              <option value="javascript">JavaScript 🟨</option>
+              <option value="python">Python 🐍 (Demo)</option>
+              <option value="html">HTML/CSS 🌐</option>
+            </select>
+            <button id="executeBtn" class="run-btn execute-btn">
+              <i class="fas fa-play"></i> Ejecutar código
+            </button>
+            <button id="clearBtn" class="run-btn clear-btn">
+              <i class="fas fa-eraser"></i> Limpiar
+            </button>
+          </div>
+          <!-- Panel de resultados de ejecución -->
+          <div id="executionResult" class="execution-result">
+            <div class="result-header">
+              <i class="fas fa-terminal"></i> Resultado de ejecución:
+            </div>
+            <div id="resultOutput" class="result-output">
+              <span style="color: #6b7280"
+                >▶ Presiona "Ejecutar" para ver el resultado aquí</span
+              >
+            </div>
+          </div>
+
+          <!-- Panel de consola/errores -->
+          <div id="consolePanel" class="console-panel" style="display: none">
+            <div class="console-header">
+              <i class="fas fa-bug"></i> Consola / Errores
+              <button id="closeConsole" class="close-console">×</button>
+            </div>
+            <div id="consoleOutput" class="console-output"></div>
+          </div>
+        </div>
+
+        <!-- Herramientas esenciales -->
+        <div>
+          <div class="section-title">
+            <span
+              ><i class="fas fa-chalkboard-user"></i> Herramientas esenciales
+              para programadores IA</span
+            >
+          </div>
+          <div class="cards-grid">
+            <div class="tech-card">
+              <i
+                class="fab fa-github"
+                style="font-size: 2rem; color: #24292e"
+              ></i>
+              <h3>GitHub Copilot</h3>
+              <p>
+                Asistente de código basado en IA generativa que acelera
+                desarrollo y sugiere implementaciones completas.
+              </p>
+            </div>
+            <div class="tech-card">
+              <i class="fas fa-chart-simple"></i>
+              <h3>LangChain</h3>
+              <p>
+                Framework para construir aplicaciones con LLMs, cadenas de
+                razonamiento y agentes con memoria.
+              </p>
+            </div>
+            <div class="tech-card">
+              <i class="fas fa-cubes"></i>
+              <h3>Ollama / LM Studio</h3>
+              <p>
+                Corre modelos locales como Llama 3, Mistral, Phi-3 en tu
+                máquina, privado y sin costes de API.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bloque de reflexión -->
+        <div
+          style="
+            background: linear-gradient(120deg, #eef2ff, #ffffff);
+            padding: 2rem;
+            border-radius: 2rem;
+            margin: 2rem 0;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              gap: 2rem;
+              align-items: center;
+              justify-content: space-between;
+            "
+          >
+            <div>
+              <h3>
+                <i class="fas fa-chart-line"></i> Impacto de la IA en desarrollo
+              </h3>
+              <p>
+                ✔ El 92% de los desarrolladores utiliza asistentes de IA según
+                encuestas recientes. <br />
+                ✔ Reducción del 40% en tiempo de debugging con herramientas
+                predictivas.<br />
+                ✔ Los modelos de código generan hasta un 45% de productividad
+                extra.
+              </p>
+            </div>
+            <div style="font-size: 4rem; color: #2563eb">
+              <i class="fas fa-arrow-trend-up"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>
+          <i class="fas fa-laptop-code"></i> TechSphere · Programación +
+          Inteligencia Artificial | Demo interactiva | 2026
+        </p>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem">
+          "La mejor manera de predecir el futuro es programarlo e implementar
+          inteligencia artificial ética"
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/gemini-api.js"></script>
+    <script src="js/script.js"></script>
+
+    <!-- JS separado - RUTA CORREGIDA -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
